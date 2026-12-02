@@ -1,7 +1,7 @@
-import NavBar from "./NavBar";
-import BookCards from "./BookCards";
+import NavBar from "../NavBar";
+import BookCards from "../books/BookCards";
 
-export default function TryItOut(){
+export default function Books(){
     return (
         <>
             <NavBar />
