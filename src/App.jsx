@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import './App.css'
 import { Routes, Route } from 'react-router-dom'
-import About from './components/About'
-import Books from './components/Books'
-import Home from './components/Home'
+import About from './components/pages/About'
+import Books from './components/pages/Books'
+import Home from './components/pages/Home'
 
 function App() {
 
