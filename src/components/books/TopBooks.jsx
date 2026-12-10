@@ -1,5 +1,5 @@
 import BookCard from "./BookCard";
-
+import './TopBooks.css'
 const topBooks = [
 	{
 		id: 156,
