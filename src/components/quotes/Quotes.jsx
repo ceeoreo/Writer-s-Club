@@ -34,6 +34,12 @@ export default function Quotes(){
 			}
     ]
 
+		const randomQuote = () => {
+			const randomIndex = Math.floor(Math.random() * quotes.length)
+			return quotes[randomIndex]
+		}
+		const quoteOfDay = randomQuote()
+
 		// const randomNum = () => {
 		// 	const randomIndex = Math.floor(Math.random() * quotes.length)
 		// 	return 
@@ -44,14 +50,11 @@ export default function Quotes(){
 			<div> 
 				<h2>Quote of the Day</h2>
 				<div>
-					{quotes.map((quote) =>
 					<Quote 
-						key={quote.id}
-						quote={quote.quote}
-						book={quote.book}
-						author={quote.author}
+						quote={quoteOfDay.quote}
+						author={quoteOfDay.author}
+						book={quoteOfDay.book}
 					/>
-				)}
 				</div>
 			</div>
 			</>
