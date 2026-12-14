@@ -1,8 +1,8 @@
 .book-card {
-  height: 200px;
+  height: 18rem;
   width: 300px; 
   background-color: aliceblue;
-  margin: 0 25px;
+  margin: 15px 25px;
   padding: 30px 30px;
   border-radius: 10px;
 }

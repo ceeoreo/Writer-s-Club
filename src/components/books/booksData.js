@@ -1,4 +1,4 @@
-const books = [
+export const books = [
     {
 			id: 123,
 			title: "The Bluest Eye",
