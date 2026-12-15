@@ -1,5 +1,7 @@
 import BookCard from "./BookCard";
 import './TopBooks.css'
+import { use, useEffect } from "react";
+
 const topBooks = [
 	{
 		id: 156,
@@ -45,29 +47,41 @@ const topBooks = [
 	}
 ]
 
-export default function TopBooks(){
-    return(
-        <div className="top-books">
-				{topBooks.map((topBook) =>
-					<BookCard 
-						key={topBook.id}
-						title={topBook.title}
-						author={topBook.author}
-						// rank={topBook.rank}
-						description={topBook.description}
-					/>
-					// if (book.rank <= 5){
-					// 	<BookCard 
-					// 		key={book.id}
-					// 		title={book.title}
-					// 		author={book.author}
-					// 		rank={book.rank}
-					// 		description={book.description}
-					// 	/>
-					// }
-				)
 
-				}
-        </div>
-    )
+
+export default function TopBooks(){
+
+// 	useEffect(() => {
+// 		async function fetchTopBooks() {
+// 			try {
+// 				const response = await fetch("https://api.nytimes.com/svc/books/v3/lists/current/{list}.json
+// ")
+// 			}
+// 		}
+// 	})
+
+	return(
+			<div className="top-books">
+			{topBooks.map((topBook) =>
+				<BookCard 
+					key={topBook.id}
+					title={topBook.title}
+					author={topBook.author}
+					// rank={topBook.rank}
+					description={topBook.description}
+				/>
+				// if (book.rank <= 5){
+				// 	<BookCard 
+				// 		key={book.id}
+				// 		title={book.title}
+				// 		author={book.author}
+				// 		rank={book.rank}
+				// 		description={book.description}
+				// 	/>
+				// }
+			)
+
+			}
+			</div>
+	)
 }
